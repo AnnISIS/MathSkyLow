@@ -1,0 +1,60 @@
+{
+  "video_id": "001",
+  "title": "二次函数基础",
+  "duration": 1200,
+  "knowledge_points": [
+    {
+      "id": "kp_001",
+      "concept": "二次函数的定义",
+      "content": "形如 y = ax² + bx + c (a≠0) 的函数叫做二次函数",
+      "timestamp": 32,
+      "difficulty": "基础",
+      "common_mistakes": ["忘记a≠0的条件", "与一次函数混淆"],
+      "teaching_tips": "先问学生这和一次函数有什么区别？引导观察最高次项"
+    },
+    {
+      "id": "kp_002",
+      "concept": "二次函数的图像",
+      "content": "二次函数的图像是一条抛物线，a>0时开口向上，a<0时开口向下",
+      "timestamp": 125,
+      "difficulty": "基础",
+      "common_mistakes": ["不知道a的符号影响开口方向"],
+      "teaching_tips": "用生活例子（篮球轨迹）引入，再让学生观察a的正负"
+    },
+    {
+      "id": "kp_003",
+      "concept": "二次函数的顶点",
+      "content": "抛物线的最高点或最低点叫做顶点，顶点坐标公式为 (-b/2a, (4ac-b²)/4a)",
+      "timestamp": 280,
+      "difficulty": "中等",
+      "common_mistakes": ["记不住顶点公式", "混淆最大值和最小值"],
+      "teaching_tips": "先让学生思考：什么情况下抛物线有最高点？什么情况有最低点？"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex_001",
+      "problem": "判断函数 y = 2x² - 3x + 1 是否为二次函数",
+      "solution_steps": [
+        "观察函数的形式",
+        "确认最高次项是x²",
+        "确认二次项系数a=2≠0",
+        "结论：是二次函数"
+      ],
+      "timestamp": 350,
+      "difficulty": "简单"
+    },
+    {
+      "id": "ex_002",
+      "problem": "求函数 y = x² - 4x + 3 的顶点坐标",
+      "solution_steps": [
+        "识别a=1, b=-4, c=3",
+        "计算横坐标：x = -b/2a = 4/2 = 2",
+        "计算纵坐标：y = 2² - 4×2 + 3 = -1",
+        "结论：顶点坐标为(2, -1)"
+      ],
+      "timestamp": 520,
+      "difficulty": "中等"
+    }
+  ]
+}
